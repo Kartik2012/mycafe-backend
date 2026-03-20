@@ -1,0 +1,5 @@
+node_modules/
+mycafe.db
+mycafe.db-shm
+mycafe.db-wal
+.env
